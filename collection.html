@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collection — Kitabghar, Bhowanipore</title>
+<meta name="description" content="Browse Kitabghar's shelves: fiction, Bengali literature, poetry, children's books, reference, graphic novels and a small Kolkata history shelf. Every book has a recommender.">
+<meta name="theme-color" content="#2B1633">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="The shelves — Kitabghar">
+<meta property="og:description" content="Two thousand books, arranged by feel and recommended by neighbours.">
+<meta property="og:image" content="assets/shelves.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Noto+Serif+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="brand" href="index.html" aria-label="Kitabghar — home">
+      <span class="brand-name">KITABGHAR<span class="brand-star" aria-hidden="true">✳</span></span>
+      <span class="brand-bn" lang="bn">কিতাবঘর</span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html" data-n="01">Home</a>
+      <a href="collection.html" data-n="02" aria-current="page">Collection</a>
+      <a href="rooms.html" data-n="03">Rooms</a>
+      <a href="events.html" data-n="04">Events</a>
+      <a href="membership.html" data-n="05">Membership</a>
+      <a href="impact.html" data-n="06">Impact</a>
+      <a href="visit.html" data-n="07">Visit</a>
+    </nav>
+    <span class="status-chip" data-status data-state="open">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span data-status-text>Open today · 10am–8pm</span>
+    </span>
+    <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav">
+      Menu <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <span class="page-watermark" aria-hidden="true">02</span>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="sep">/</span><span class="now">Collection</span>
+      </nav>
+      <div class="page-hero-grid">
+        <div>
+          <p class="eyebrow">The catalogue · arranged by feel</p>
+          <h1 class="page-title">The <em class="display-italic">shelves</em></h1>
+          <p class="page-lede">Two thousand books do not fit on one page. Here are twenty-seven we keep pressing into people’s hands — each one tied to the neighbour who recommended it. Filter by shelf, language, or how much time you have.</p>
+          <p class="bn-line" lang="bn">তাকগুলো আপনাকে ডাকছে।</p>
+        </div>
+        <div class="page-meta">
+          <div class="row"><span>Books on shelves</span><b>2,000</b></div>
+          <div class="row"><span>Sampled here</span><b>27</b></div>
+          <div class="row"><span>Borrowing</span><b>2 books · 3 weeks</b></div>
+          <div class="row"><span>Fines</span><b>none, ever</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="shelf-title">
+    <div class="wrap">
+      <h2 id="shelf-title" class="sr-only">Browse by shelf</h2>
+
+      <div class="shelf-tabs" role="tablist" aria-label="Shelf categories">
+        <button class="shelf-tab" type="button" role="tab" aria-selected="true" data-shelf="all">All shelves <span class="n">27</span></button>
+        <button class="shelf-tab" type="button" role="tab" aria-selected="false" data-shelf="fiction">Fiction <span class="n">05</span></button>
+        <button class="shelf-tab" type="button" role="tab" aria-selected="false" data-shelf="bengali">Bengali <span class="n">05</span></button>
+        <button class="shelf-tab" type="button" role="tab" aria-selected="false" data-shelf="poetry">Poetry <span class="n">04</span></button>
+        <button class="shelf-tab" type="button" role="tab" aria-selected="false" data-shelf="children">Children <span class="n">04</span></button>
+        <button class="shelf-tab" type="button" role="tab" aria-selected="false" data-shelf="reference">Reference <span class="n">03</span></button>
+        <button class="shelf-tab" type="button" role="tab" aria-selected="false" data-shelf="graphic">Graphic <span class="n">03</span></button>
+        <button class="shelf-tab" type="button" role="tab" aria-selected="false" data-shelf="kolkata">Kolkata <span class="n">03</span></button>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group">
+          <span class="filter-label">Language</span>
+          <button class="chip" type="button" data-filter="lang" data-value="all" aria-pressed="true">Any</button>
+          <button class="chip" type="button" data-filter="lang" data-value="English" aria-pressed="false">English</button>
+          <button class="chip" type="button" data-filter="lang" data-value="Bengali" aria-pressed="false">বাংলা</button>
+          <button class="chip" type="button" data-filter="lang" data-value="Bilingual" aria-pressed="false">Bilingual</button>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Mood</span>
+          <button class="chip" type="button" data-filter="tag" data-value="short" aria-pressed="false">Short reads</button>
+          <button class="chip" type="button" data-filter="tag" data-value="staff" aria-pressed="false">Staff pick</button>
+        </div>
+        <p class="filter-count"><b data-cat-count>27</b> of <span data-cat-total>27</span> books shown</p>
+      </div>
+
+      <div class="cat-grid" data-cat-grid>
+
+        <article class="cat-card" data-shelf="fiction" data-lang="English" data-tags="staff" style="--stripe:var(--plum)">
+          <div class="cat-top"><span class="cat-no">FIC · 014</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">The Hungry Tide</h3><p class="cat-author">Amitav Ghosh</p></div>
+          <p class="cat-desc">Dolphins, tigers and the Sundarbans — a novel about a place that keeps rearranging itself.</p>
+          <p class="reco">Recommended by <b>Sourav</b> · “Read it before the tide goes out.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="The Hungry Tide" data-request-author="Amitav Ghosh">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="fiction" data-lang="English" data-tags="staff" style="--stripe:var(--rust)">
+          <div class="cat-top"><span class="cat-no">FIC · 002</span><span class="avail" data-avail="out">on loan</span></div>
+          <div><h3 class="cat-title">The God of Small Things</h3><p class="cat-author">Arundhati Roy</p></div>
+          <p class="cat-desc">A family, a river, and one terrible afternoon in Kerala. The sentences alone are worth the walk.</p>
+          <p class="reco">Recommended by <b>Anwesha</b> · “The kind of book you finish and immediately re-read the first page.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span></div>
+            <button class="link-arrow" type="button" data-request-title="The God of Small Things" data-request-author="Arundhati Roy">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="fiction" data-lang="English" data-tags="staff" style="--stripe:var(--acid)">
+          <div class="cat-top"><span class="cat-no">FIC · 031</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">A Burning</h3><p class="cat-author">Megha Majumdar</p></div>
+          <p class="cat-desc">Three lives pulled tight around a single accusation. Fast, sharp, and impossible to put down halfway.</p>
+          <p class="reco">Recommended by <b>Rafiq</b> · “I missed my stop twice.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="A Burning" data-request-author="Megha Majumdar">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="fiction" data-lang="English" data-tags="short" style="--stripe:var(--tar)">
+          <div class="cat-top"><span class="cat-no">FIC · 048</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">The Adivasi Will Not Dance</h3><p class="cat-author">Hansda Sowvendra Shekhar</p></div>
+          <p class="cat-desc">Stories from Jharkhand, told without a tourist’s gaze. Ten stories, one long shadow.</p>
+          <p class="reco">Recommended by <b>Jojo</b> · “Start with ‘The Adivasi Will Not Dance’. Then sit quietly.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag">short reads</span></div>
+            <button class="link-arrow" type="button" data-request-title="The Adivasi Will Not Dance" data-request-author="Hansda Sowvendra Shekhar">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="fiction" data-lang="English" data-tags="short" style="--stripe:var(--plum)">
+          <div class="cat-top"><span class="cat-no">FIC · 019</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">Ghachar Ghochar</h3><p class="cat-author">Vivek Shanbhag</p></div>
+          <p class="cat-desc">A family climbs, and the furniture changes. Under 120 pages; it will still follow you home.</p>
+          <p class="reco">Recommended by <b>Nandita</b> · “The most polite kind of menace.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag">short reads</span></div>
+            <button class="link-arrow" type="button" data-request-title="Ghachar Ghochar" data-request-author="Vivek Shanbhag">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="bengali" data-lang="Bengali" data-tags="staff" style="--stripe:var(--rust)">
+          <div class="cat-top"><span class="cat-no">BEN · 002</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title"><span class="bn" lang="bn">পথের পাঁচালী</span></h3><p class="cat-author">Bibhutibhushan Bandyopadhyay</p></div>
+          <p class="cat-desc">Opu and Durga, a village, and a train you can hear coming from the next page.</p>
+          <p class="reco">Recommended by <b>Rupa, 11</b> · “The village is the main character.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">বাংলা</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="পথের পাঁচালী" data-request-author="Bibhutibhushan Bandyopadhyay">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="bengali" data-lang="Bengali" data-tags="short" style="--stripe:var(--tar)">
+          <div class="cat-top"><span class="cat-no">BEN · 007</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title"><span class="bn" lang="bn">গল্পগুচ্ছ</span></h3><p class="cat-author">Rabindranath Tagore</p></div>
+          <p class="cat-desc">Ninety stories. Start with ‘The Postmaster’ and lose an evening without noticing.</p>
+          <p class="reco">Recommended by <b>Madhabi</b> · “One story a night. No hurry.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">বাংলা</span><span class="tag">short reads</span></div>
+            <button class="link-arrow" type="button" data-request-title="গল্পগুচ্ছ" data-request-author="Rabindranath Tagore">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="bengali" data-lang="Bengali" data-tags="staff" style="--stripe:var(--plum)">
+          <div class="cat-top"><span class="cat-no">BEN · 011</span><span class="avail" data-avail="out">on loan</span></div>
+          <div><h3 class="cat-title"><span class="bn" lang="bn">আরণ্যক</span></h3><p class="cat-author">Bibhutibhushan Bandyopadhyay</p></div>
+          <p class="cat-desc">Forest, hunger, and a man learning to listen. The best book about leaving a city behind.</p>
+          <p class="reco">Recommended by <b>Sourav</b> · “I read it in the quiet room and forgot to go home.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">বাংলা</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="আরণ্যক" data-request-author="Bibhutibhushan Bandyopadhyay">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="bengali" data-lang="Bengali" data-tags="short" style="--stripe:var(--acid)">
+          <div class="cat-top"><span class="cat-no">BEN · 019</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title"><span class="bn" lang="bn">চাঁদের পাহাড়</span></h3><p class="cat-author">Bibhutibhushan Bandyopadhyay</p></div>
+          <p class="cat-desc">Shankar’s Africa: lions, maps, and the book that made a generation pack a bag.</p>
+          <p class="reco">Recommended by <b>Arko, 12</b> · “Best adventure book. Better than the film.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">বাংলা</span><span class="tag">short reads</span></div>
+            <button class="link-arrow" type="button" data-request-title="চাঁদের পাহাড়" data-request-author="Bibhutibhushan Bandyopadhyay">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="bengali" data-lang="Bengali" data-tags="staff" style="--stripe:var(--plum)">
+          <div class="cat-top"><span class="cat-no">BEN · 024</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title"><span class="bn" lang="bn">বনলতা সেন</span></h3><p class="cat-author">Jibanananda Das</p></div>
+          <p class="cat-desc">The poem everyone knows by heart, in a copy small enough for a coat pocket.</p>
+          <p class="reco">Recommended by <b>Ishita</b> · “Read it aloud. It is a different book out loud.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">বাংলা</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="বনলতা সেন" data-request-author="Jibanananda Das">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="poetry" data-lang="Bilingual" data-tags="staff" style="--stripe:var(--plum)">
+          <div class="cat-top"><span class="cat-no">POE · 007</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">Selected Poems</h3><p class="cat-author">Jibanananda Das</p></div>
+          <p class="cat-desc">Bengali and English facing pages. Read the Bengali first, then let the English argue with you.</p>
+          <p class="reco">Recommended by <b>Madhabi</b> · “Even a small Bengali is enough to begin.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">Bilingual</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="Selected Poems" data-request-author="Jibanananda Das">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="poetry" data-lang="English" data-tags="" style="--stripe:var(--rust)">
+          <div class="cat-top"><span class="cat-no">POE · 012</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">The Essential Rumi</h3><p class="cat-author">Rumi · trans. Coleman Barks</p></div>
+          <p class="cat-desc">Old questions, new songs. Good for a bad Tuesday and a long bus ride.</p>
+          <p class="reco">Recommended by <b>Jojo</b> · “Open anywhere. It knows what you needed.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span></div>
+            <button class="link-arrow" type="button" data-request-title="The Essential Rumi" data-request-author="Rumi">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="poetry" data-lang="English" data-tags="staff" style="--stripe:var(--tar)">
+          <div class="cat-top"><span class="cat-no">POE · 021</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">A Fortune for Your Disaster</h3><p class="cat-author">Hanif Abdurraqib</p></div>
+          <p class="cat-desc">Poems about grief, music and the strange work of repair. Loud enough to be quiet.</p>
+          <p class="reco">Recommended by <b>Ishita</b> · “I underlined so much the book now opens at the good parts.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="A Fortune for Your Disaster" data-request-author="Hanif Abdurraqib">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="poetry" data-lang="English" data-tags="short" style="--stripe:var(--acid)">
+          <div class="cat-top"><span class="cat-no">POE · 018</span><span class="avail" data-avail="out">on loan</span></div>
+          <div><h3 class="cat-title">Citizen Illegal</h3><p class="cat-author">José Olivarez</p></div>
+          <p class="cat-desc">Poems that move between two countries and one family, with a joke and a knife.</p>
+          <p class="reco">Recommended by <b>Rafiq</b> · “Short enough for one sitting, strong enough for a month.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag">short reads</span></div>
+            <button class="link-arrow" type="button" data-request-title="Citizen Illegal" data-request-author="José Olivarez">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="children" data-lang="English" data-tags="short" style="--stripe:var(--rust)">
+          <div class="cat-top"><span class="cat-no">CHI · 003</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">Grandma’s Bag of Stories</h3><p class="cat-author">Sudha Murty</p></div>
+          <p class="cat-desc">For reading aloud, one chapter before bed. Contains at least three excellent grandmothers.</p>
+          <p class="reco">Recommended by <b>Rupa, 11</b> · “My grandmother reads it to me in her own voice.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag">short reads</span></div>
+            <button class="link-arrow" type="button" data-request-title="Grandma's Bag of Stories" data-request-author="Sudha Murty">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="children" data-lang="English" data-tags="short" style="--stripe:var(--acid)">
+          <div class="cat-top"><span class="cat-no">CHI · 009</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">The Gopi Diaries</h3><p class="cat-author">Sudha Murty</p></div>
+          <p class="cat-desc">A puppy narrates. Chaos follows. Perfect for 6 and up, and for adults who need a soft book.</p>
+          <p class="reco">Recommended by <b>Arko, 12</b> · “I read it to my cousin. She kept the book.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag">short reads</span></div>
+            <button class="link-arrow" type="button" data-request-title="The Gopi Diaries" data-request-author="Sudha Murty">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="children" data-lang="English" data-tags="staff" style="--stripe:var(--plum)">
+          <div class="cat-top"><span class="cat-no">CHI · 014</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">The Night Diary</h3><p class="cat-author">Veera Hiranandani</p></div>
+          <p class="cat-desc">Partition, told in letters from a girl to her mother. For older readers; handles it gently.</p>
+          <p class="reco">Recommended by <b>Anwesha</b> · “A brave book for children who ask hard questions.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="The Night Diary" data-request-author="Veera Hiranandani">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="children" data-lang="Bilingual" data-tags="short" style="--stripe:var(--tar)">
+          <div class="cat-top"><span class="cat-no">CHI · 021</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">The Why-Why Girl</h3><p class="cat-author">Mahasweta Devi</p></div>
+          <p class="cat-desc">Moyna asks why. The whole village answers. A small book with a very large question.</p>
+          <p class="reco">Recommended by <b>Rupa, 11</b> · “She is like me. I also ask why.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">Bilingual</span><span class="tag">short reads</span></div>
+            <button class="link-arrow" type="button" data-request-title="The Why-Why Girl" data-request-author="Mahasweta Devi">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="reference" data-lang="English" data-tags="staff" style="--stripe:var(--plum)">
+          <div class="cat-top"><span class="cat-no">REF · 002</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">The Calcutta Cookbook</h3><p class="cat-author">Minakshie Dasgupta</p></div>
+          <p class="cat-desc">Recipes, gossip and a city’s kitchens. Not a diet book; do not read hungry.</p>
+          <p class="reco">Recommended by <b>Nandita</b> · “The kosha mangsho recipe has ended arguments.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="The Calcutta Cookbook" data-request-author="Minakshie Dasgupta">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="reference" data-lang="Bilingual" data-tags="short" style="--stripe:var(--line)">
+          <div class="cat-top"><span class="cat-no">REF · 010</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">Bengali for Beginners</h3><p class="cat-author">Kitabghar volunteers</p></div>
+          <p class="cat-desc">A gentle phrasebook made at our own table for the neighbourly adult. Ask at the desk.</p>
+          <p class="reco">Recommended by <b>Madhabi</b> · “Start with ‘আরেকটু চা?’ — another cup of tea?”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">Bilingual</span><span class="tag">short reads</span></div>
+            <button class="link-arrow" type="button" data-request-title="Bengali for Beginners" data-request-author="Kitabghar volunteers">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="reference" data-lang="English" data-tags="" style="--stripe:var(--tar)">
+          <div class="cat-top"><span class="cat-no">REF · 001</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">The Oxford Companion to English Literature</h3><p class="cat-author">ed. Margaret Drabble</p></div>
+          <p class="cat-desc">The shelf’s backstop for arguments about books. Heavy, dependable, slightly out of date.</p>
+          <p class="reco">Recommended by <b>Anwesha</b> · “Our most consulted book that nobody borrows.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span></div>
+            <button class="link-arrow" type="button" data-request-title="The Oxford Companion to English Literature" data-request-author="Margaret Drabble">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="graphic" data-lang="English" data-tags="short" style="--stripe:var(--tar)">
+          <div class="cat-top"><span class="cat-no">GRA · 004</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">The Arrival</h3><p class="cat-author">Shaun Tan</p></div>
+          <p class="cat-desc">A wordless story of arriving somewhere strange. Bring a child and let them narrate.</p>
+          <p class="reco">Recommended by <b>Arko, 12</b> · “I understood it without any words.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag">short reads</span></div>
+            <button class="link-arrow" type="button" data-request-title="The Arrival" data-request-author="Shaun Tan">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="graphic" data-lang="English" data-tags="staff" style="--stripe:var(--plum)">
+          <div class="cat-top"><span class="cat-no">GRA · 006</span><span class="avail" data-avail="out">on loan</span></div>
+          <div><h3 class="cat-title">Persepolis</h3><p class="cat-author">Marjane Satrapi</p></div>
+          <p class="cat-desc">Growing up in Iran, drawn in black and white. Funny, furious, and very human.</p>
+          <p class="reco">Recommended by <b>Ishita</b> · “I gave it to my mother. She finished it in one night.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="Persepolis" data-request-author="Marjane Satrapi">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="graphic" data-lang="English" data-tags="staff" style="--stripe:var(--rust)">
+          <div class="cat-top"><span class="cat-no">GRA · 011</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">Kari</h3><p class="cat-author">Amruta Patil</p></div>
+          <p class="cat-desc">A city book with a spine of steel: heartbreak, a canal, and a heroine who does not soften.</p>
+          <p class="reco">Recommended by <b>Ishita</b> · “Finished it on the 47 bus and missed my stop.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="Kari" data-request-author="Amruta Patil">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="kolkata" data-lang="English" data-tags="staff" style="--stripe:var(--plum)">
+          <div class="cat-top"><span class="cat-no">KOL · 009</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">The Epic City</h3><p class="cat-author">Kushanava Choudhury</p></div>
+          <p class="cat-desc">A love letter to Calcutta that also complains about it. Read the fish-market chapter first.</p>
+          <p class="reco">Recommended by <b>Nandita</b> · “Then walk to Gariahat and look again.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="The Epic City" data-request-author="Kushanava Choudhury">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="kolkata" data-lang="English" data-tags="staff" style="--stripe:var(--rust)">
+          <div class="cat-top"><span class="cat-no">KOL · 013</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">Calcutta: Two Years in the City</h3><p class="cat-author">Amit Chaudhuri</p></div>
+          <p class="cat-desc">Essays that walk instead of argue. A slow, observant book for a slow, observing city.</p>
+          <p class="reco">Recommended by <b>Anwesha</b> · “It made me notice my own street.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span><span class="tag tag--staff">staff pick</span></div>
+            <button class="link-arrow" type="button" data-request-title="Calcutta: Two Years in the City" data-request-author="Amit Chaudhuri">Request</button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-shelf="kolkata" data-lang="English" data-tags="" style="--stripe:var(--acid)">
+          <div class="cat-top"><span class="cat-no">KOL · 001</span><span class="avail" data-avail="in">on shelf</span></div>
+          <div><h3 class="cat-title">City of Joy</h3><p class="cat-author">Dominique Lapierre</p></div>
+          <p class="cat-desc">The old, huge, flawed novel everyone borrows eventually. Take it with a pinch of salt and a cup of tea.</p>
+          <p class="reco">Recommended by <b>Sourav</b> · “Read it as fiction, then go meet the real city.”</p>
+          <div class="cat-foot">
+            <div class="cat-tags"><span class="tag">English</span></div>
+            <button class="link-arrow" type="button" data-request-title="City of Joy" data-request-author="Dominique Lapierre">Request</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" data-empty>
+        <h3>Nothing on this shelf — yet.</h3>
+        <p class="muted">Try another shelf or language. Or ask us to find it; we like a hunt.</p>
+        <a class="btn btn--small" href="#request-book">Request a book <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured shelf -->
+  <section class="section section--acid" aria-labelledby="short-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-index">Shelf 02 / under 200 pages</span>
+        <div>
+          <p class="eyebrow" style="color:var(--ink)">For a Tuesday evening</p>
+          <h2 class="section-title" id="short-title">Six books to read in <span class="ital" style="color:var(--rust-ink)">one sitting</span></h2>
+        </div>
+        <p class="section-lead">Short is not small. Each of these can be finished between chai and dinner — then argued about properly.</p>
+      </div>
+
+      <div class="featured-strip">
+        <a class="mini-book" href="collection.html" style="--stripe:var(--plum)">
+          <span class="no">01 · 119 pp</span>
+          <span class="t">Ghachar Ghochar</span>
+          <span class="a">Vivek Shanbhag</span>
+          <span class="bar" aria-hidden="true"></span>
+        </a>
+        <a class="mini-book" href="collection.html" style="--stripe:var(--rust)">
+          <span class="no">02 · 128 pp</span>
+          <span class="t">The Arrival</span>
+          <span class="a">Shaun Tan</span>
+          <span class="bar" aria-hidden="true"></span>
+        </a>
+        <a class="mini-book" href="collection.html" style="--stripe:var(--plum)">
+          <span class="no">03 · 148 pp</span>
+          <span class="t">Chander Pahar</span>
+          <span class="a">Bibhutibhushan</span>
+          <span class="bar" aria-hidden="true"></span>
+        </a>
+        <a class="mini-book" href="collection.html" style="--stripe:var(--tar)">
+          <span class="no">04 · 112 pp</span>
+          <span class="t">Citizen Illegal</span>
+          <span class="a">José Olivarez</span>
+          <span class="bar" aria-hidden="true"></span>
+        </a>
+        <a class="mini-book" href="collection.html" style="--stripe:var(--rust)">
+          <span class="no">05 · 128 pp</span>
+          <span class="t">Kari</span>
+          <span class="a">Amruta Patil</span>
+          <span class="bar" aria-hidden="true"></span>
+        </a>
+        <a class="mini-book" href="collection.html" style="--stripe:var(--tar)">
+          <span class="no">06 · 96 pp</span>
+          <span class="t">Bengali for Beginners</span>
+          <span class="a">Kitabghar volunteers</span>
+          <span class="bar" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Request -->
+  <section class="section section--dotted" aria-labelledby="request-title">
+    <div class="wrap">
+      <div class="visit-grid">
+        <div>
+          <p class="eyebrow">Can’t find it?</p>
+          <h2 class="section-title" id="request-title">We’ll try to <span class="ital">get it.</span></h2>
+          <p class="lede" style="margin-top:20px">A library is a promise that the book you need might already be on its way. Tell us the title. If it is not on our shelves, we will ask the network, the second-hand stalls, or the member who owns three copies.</p>
+          <div style="margin-top:34px;display:grid;gap:18px;max-width:48ch">
+            <div class="include" style="border-top:1px solid var(--line);padding-top:16px">
+              <span class="n">01</span>
+              <span><b>You ask.</b><span>Any title, any language. A name is enough; we’ll find the rest.</span></span>
+            </div>
+            <div class="include">
+              <span class="n">02</span>
+              <span><b>We hunt.</b><span>Our volunteers check the shelves, other members, and the stalls on College Street.</span></span>
+            </div>
+            <div class="include">
+              <span class="n">03</span>
+              <span><b>We call you.</b><span>Usually within a week. No fee, no fine if it takes longer.</span></span>
+            </div>
+          </div>
+        </div>
+
+        <form class="form-card" id="request-book" data-demo-form data-success="Request stamped. In the real library, a volunteer would call you within a week. (This demo sends nothing.)" novalidate>
+          <h3 class="form-title">Request a book</h3>
+          <p class="form-note">Demo form · no personal data is collected or sent.</p>
+          <div class="form-grid">
+            <div class="field field--full">
+              <label for="req-title">Title</label>
+              <input id="req-title" name="title" type="text" placeholder="The book you’re after" required>
+            </div>
+            <div class="field field--full">
+              <label for="req-author">Author <span class="muted" style="text-transform:none;letter-spacing:0">(if you know)</span></label>
+              <input id="req-author" name="author" type="text" placeholder="Or leave it to us">
+            </div>
+            <div class="field">
+              <label for="req-name">Your name</label>
+              <input id="req-name" name="name" type="text" placeholder="First name is fine" required>
+            </div>
+            <div class="field">
+              <label for="req-contact">Phone or email</label>
+              <input id="req-contact" name="contact" type="text" placeholder="How we reach you" required>
+            </div>
+            <div class="field field--full">
+              <label for="req-note">Anything else?</label>
+              <textarea id="req-note" name="note" placeholder="Large print, Bengali translation, no rush…"></textarea>
+            </div>
+          </div>
+          <div class="form-foot">
+            <button class="btn" type="submit">Send the request <span class="arrow" aria-hidden="true">→</span></button>
+            <p class="form-status" data-form-status role="status">A volunteer reads every request. We never share your number.</p>
+          </div>
+          <span class="stamp" aria-hidden="true"><span><b>Request</b>received<br>Kitabghar</span></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">KITABGHAR<span class="brand-star" aria-hidden="true">✳</span></span>
+        <span class="brand-bn" lang="bn">কিতাবঘর</span>
+        <p>A community library and learning commons in Bhowanipore, Kolkata. Free to enter, free to read. A room, a shelf, a key to the city.</p>
+      </div>
+      <div class="footer-col">
+        <h3>The room</h3>
+        <ul>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="rooms.html">Reading rooms</a></li>
+          <li><a href="events.html">Events &amp; clubs</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="impact.html">Impact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Come in</h3>
+        <ul>
+          <li><a href="visit.html">Plan a visit</a></li>
+          <li><a href="visit.html#donate">Donate books</a></li>
+          <li><a href="membership.html#faq">FAQ</a></li>
+          <li><a href="mailto:hello@kitabghar.in">Email us</a></li>
+          <li><a href="https://instagram.com">@kitabghar.kolkata</a></li>
+        </ul>
+      </div>
+      <div class="footer-visit">
+        <b>14A Atul Krishna Bose Lane</b>
+        <span>Bhowanipore, Kolkata 700020</span>
+        <div class="hours">
+          <span>Tue–Fri</span><span>10am–8pm</span>
+          <span>Saturday</span><span>9am–9pm</span>
+          <span>Sunday</span><span>10am–6pm</span>
+          <span>Monday</span><span>closed</span>
+        </div>
+        <a href="mailto:hello@kitabghar.in" style="color:var(--acid)">hello@kitabghar.in</a>
+        <span class="bn" lang="bn">পড়তে আসুন। চা আছে।</span>
+      </div>
+    </div>
+    <div class="footer-big" aria-hidden="true">কিতাবঘর · KITABGHAR</div>
+    <div class="footer-base">
+      <span>© <span data-year>2026</span> Kitabghar · Bhowanipore, Kolkata · est. 2018</span>
+      <span>Design demo · a fictional library · forms don’t send · <span class="accent">paper, ink &amp; pixels</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>

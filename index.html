@@ -1,56 +1,417 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Temp 9 — Placeholder</title>
-  <meta name="theme-color" content="#FBF6EF">
-  <style>
-    :root{--paper:#FBF6EF;--ink:#2C2420;--muted:#7A6A5E;--terracotta:#D96C4F;--marigold:#E9A23B}
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;display:grid;place-items:center;padding:24px;
-      background:
-        radial-gradient(60vw 60vw at 85% -10%, rgba(233,162,59,.18), transparent 70%),
-        radial-gradient(50vw 50vw at 0% 110%, rgba(217,108,79,.14), transparent 70%),
-        var(--paper);
-      color:var(--ink);
-      font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-    }
-    .card{
-      width:min(560px,100%);text-align:center;padding:56px 36px;
-      background:rgba(255,255,255,.72);backdrop-filter:blur(8px);
-      border:1px solid rgba(44,36,32,.08);border-radius:28px;
-      box-shadow:0 30px 60px -30px rgba(44,36,32,.35);
-    }
-    .badge{
-      display:inline-block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;
-      font-weight:700;color:var(--terracotta);margin-bottom:20px;
-    }
-    h1{
-      font-family:Georgia,"Times New Roman",serif;font-weight:400;
-      font-size:clamp(40px,9vw,68px);line-height:1;margin:0 0 18px;
-    }
-    h1 em{font-style:italic;color:var(--terracotta)}
-    p{color:var(--muted);font-size:16px;line-height:1.7;margin:0 auto 28px;max-width:40ch}
-    a{
-      display:inline-block;text-decoration:none;font-weight:700;font-size:15px;
-      color:#fff;background:linear-gradient(135deg,var(--terracotta),var(--marigold));
-      padding:14px 26px;border-radius:999px;
-      box-shadow:0 12px 24px -10px rgba(217,108,79,.7);
-      transition:transform .2s ease, box-shadow .2s ease;
-    }
-    a:hover{transform:translateY(-2px);box-shadow:0 18px 30px -12px rgba(217,108,79,.8)}
-    .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--marigold);margin:0 3px}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitabghar — A room, a shelf, a key to the city</title>
+<meta name="description" content="A community library and learning commons in Bhowanipore, Kolkata. Two thousand books, one quiet room, five clubs — free for anyone who walks in.">
+<meta name="theme-color" content="#2B1633">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Kitabghar — A room, a shelf, a key to the city">
+<meta property="og:description" content="A community library in Bhowanipore, Kolkata. Free to enter, free to read.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero-table.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Noto+Serif+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Library",
+  "name": "Kitabghar",
+  "alternateName": "কিতাবঘর",
+  "description": "A community library and learning commons in Bhowanipore, Kolkata. Free membership, reading rooms, clubs and mentoring.",
+  "foundingDate": "2018",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "14A Atul Krishna Bose Lane",
+    "addressLocality": "Bhowanipore, Kolkata",
+    "postalCode": "700020",
+    "addressCountry": "IN"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "18:00"}
+  ],
+  "email": "hello@kitabghar.in",
+  "isAccessibleForFree": true
+}
+</script>
 </head>
 <body>
-  <main class="card">
-    <span class="badge">Temporary slot <span class="dot"></span> temp9</span>
-    <h1>Temp <em>9</em></h1>
-    <p>This repository is a temporary placeholder. The page is live and ready to be replaced with a real project.</p>
-    <a href="https://choudhary98akash.github.io/temp4/">See the main demo &rarr;</a>
-  </main>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="brand" href="index.html" aria-label="Kitabghar — home">
+      <span class="brand-name">KITABGHAR<span class="brand-star" aria-hidden="true">✳</span></span>
+      <span class="brand-bn" lang="bn">কিতাবঘর</span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html" data-n="01" aria-current="page">Home</a>
+      <a href="collection.html" data-n="02">Collection</a>
+      <a href="rooms.html" data-n="03">Rooms</a>
+      <a href="events.html" data-n="04">Events</a>
+      <a href="membership.html" data-n="05">Membership</a>
+      <a href="impact.html" data-n="06">Impact</a>
+      <a href="visit.html" data-n="07">Visit</a>
+    </nav>
+    <span class="status-chip" data-status data-state="open">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span data-status-text>Open today · 10am–8pm</span>
+    </span>
+    <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav">
+      Menu <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-topline">
+        <span>A community library · Bhowanipore, Kolkata</span>
+        <span>est. 2018 · free for anyone</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">A room, a shelf, a key to the city</p>
+          <h1 class="display-1">
+            <span class="line">A room,</span>
+            <span class="line indent">a shelf,</span>
+            <span class="line">a key</span>
+            <span class="line">to the <em>city.</em></span>
+          </h1>
+          <p class="hero-sub">Two thousand books, one quiet room, and five clubs in Bhowanipore — free for anyone who walks in. Pull up a chair. Stay for chai.</p>
+          <div class="hero-actions">
+            <a class="btn" href="visit.html">Plan a visit <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn--ghost" href="collection.html">Browse the shelves <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-footnote">No membership needed to sit · বাংলা ও English</p>
+        </div>
+
+        <div class="hero-media">
+          <figure class="photo-frame">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="photo">
+              <img src="assets/hero-table.jpg" alt="Afternoon light falling across the long reading table and shelves at Kitabghar" width="1600" height="938" fetchpriority="high">
+            </div>
+            <figcaption>
+              <span>The room · 4.40pm</span>
+              <span>Bhowanipore</span>
+            </figcaption>
+          </figure>
+          <div class="hero-sticker" aria-hidden="true">
+            <span><strong>2018</strong><em>est.</em><br>a chair<br>for you</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-open">
+        <span data-open-line>We are <span class="live">open right now</span></span>
+        <span class="muted" data-open-detail>Today until 8pm · no card, no fee, no appointment.</span>
+        <span><b data-seats>14 seats free</b> · <a href="visit.html">find the door ↗</a></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ticker -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item"><b>Read</b> <span class="sep">✳</span> বই</span>
+      <span class="marquee-item"><b>Sit</b> <span class="sep">✳</span> quiet room</span>
+      <span class="marquee-item"><b>Meet</b> <span class="sep">✳</span> five clubs</span>
+      <span class="marquee-item"><b>Belong</b> <span class="sep">✳</span> চা আছে</span>
+      <span class="marquee-item"><b>2,000 books</b> <span class="sep">✳</span> 620 members</span>
+      <span class="marquee-item"><b>Free</b> <span class="sep">✳</span> to enter, to read</span>
+    </div>
+  </div>
+
+  <!-- Ledger strip -->
+  <section class="open-strip" aria-label="At a glance">
+    <div class="wrap">
+      <div class="open-grid">
+        <div class="open-cell">
+          <span class="k">Hours</span>
+          <span class="v">Tue–Sun<small>Mondays closed</small></span>
+        </div>
+        <div class="open-cell">
+          <span class="k">Borrowing</span>
+          <span class="v">2 books<small>for 3 weeks · no fines</small></span>
+        </div>
+        <div class="open-cell">
+          <span class="k">Inside</span>
+          <span class="v">3 rooms<small>silent, quiet, kids</small></span>
+        </div>
+        <div class="open-cell">
+          <span class="k">The price</span>
+          <span class="v">Free<small>always · really</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New arrivals -->
+  <section class="section shelf-block" aria-labelledby="arrivals-title">
+    <div class="wrap">
+      <div class="shelf-head">
+        <div>
+          <p class="eyebrow">Shelf 01 · just back</p>
+          <h2 class="section-title" id="arrivals-title">New <span class="ital">arrivals</span></h2>
+        </div>
+        <div class="shelf-controls">
+          <button class="shelf-btn" type="button" data-shelf-prev aria-label="Scroll the new arrivals shelf left">←</button>
+          <button class="shelf-btn" type="button" data-shelf-next aria-label="Scroll the new arrivals shelf right">→</button>
+        </div>
+      </div>
+
+      <div class="shelf-scroll" data-shelf-auto tabindex="0" aria-label="New arrivals, horizontally scrollable">
+        <div class="spine-row">
+          <a class="book-spine book-spine--plum" href="collection.html" aria-label="The Epic City by Kushanava Choudhury, recommended by Nandita">
+            <span class="spine-top"><span class="spine-cat">KOL · 09</span><span class="spine-mark" aria-hidden="true">✳</span></span>
+            <span class="spine-bands" aria-hidden="true"></span>
+            <span class="spine-title">The Epic City</span>
+            <span class="spine-author">Kushanava Choudhury</span>
+            <span class="spine-reco">Nandita: “Read the fish-market chapter first. Then walk to Gariahat.”</span>
+          </a>
+
+          <a class="book-spine book-spine--rust" href="collection.html" aria-label="Pather Panchali by Bibhutibhushan Bandyopadhyay, recommended by Rupa">
+            <span class="spine-top"><span class="spine-cat">BEN · 02</span><span class="spine-mark" aria-hidden="true">✳</span></span>
+            <span class="spine-bands" aria-hidden="true"></span>
+            <span class="spine-title"><span lang="bn">পথের পাঁচালী</span></span>
+            <span class="spine-author">Bibhutibhushan</span>
+            <span class="spine-reco">Rupa, 11: “The village is the main character. Harihar is my least favourite.”</span>
+          </a>
+
+          <a class="book-spine book-spine--tar" href="collection.html" aria-label="The Arrival by Shaun Tan, recommended by Arko">
+            <span class="spine-top"><span class="spine-cat">GRA · 04</span><span class="spine-mark" aria-hidden="true">✳</span></span>
+            <span class="spine-bands" aria-hidden="true"></span>
+            <span class="spine-title">The Arrival</span>
+            <span class="spine-author">Shaun Tan</span>
+            <span class="spine-reco">Arko: “No words at all. Bring a child and let them narrate.”</span>
+          </a>
+
+          <a class="book-spine book-spine--acid" href="collection.html" aria-label="Selected Poems by Jibanananda Das, recommended by Madhabi">
+            <span class="spine-top"><span class="spine-cat">POE · 07</span><span class="spine-mark" aria-hidden="true">✳</span></span>
+            <span class="spine-bands" aria-hidden="true"></span>
+            <span class="spine-title">Selected Poems</span>
+            <span class="spine-author">Jibanananda Das</span>
+            <span class="spine-reco">Madhabi: “Read ‘Banalata Sen’ out loud, even if your Bengali is small.”</span>
+          </a>
+
+          <a class="book-spine book-spine--line" href="collection.html" aria-label="The Hungry Tide by Amitav Ghosh, recommended by Sourav">
+            <span class="spine-top"><span class="spine-cat">FIC · 14</span><span class="spine-mark" aria-hidden="true">✳</span></span>
+            <span class="spine-bands" aria-hidden="true"></span>
+            <span class="spine-title">The Hungry Tide</span>
+            <span class="spine-author">Amitav Ghosh</span>
+            <span class="spine-reco">Sourav: “For the tide, the tiger, and a place that refuses to stay still.”</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="shelf-note">
+        <span>Five of 2,000. The rest are on shelves, not algorithms.</span>
+        <a class="link-arrow" href="collection.html">Browse the full collection <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- This week -->
+  <section class="section section--dotted" aria-labelledby="week-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-index">This week / 02</span>
+        <div>
+          <p class="eyebrow">The social heart</p>
+          <h2 class="section-title" id="week-title">This week, <span class="ital">the room fills up</span></h2>
+        </div>
+        <a class="link-arrow" href="events.html">All clubs &amp; times <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="club-grid">
+        <article class="club-card reveal">
+          <div class="club-top">
+            <div class="club-day"><b>Tue</b><span>7.00 pm</span></div>
+            <span class="club-num">01 / 05</span>
+          </div>
+          <div>
+            <h3>Poetry Circle</h3>
+            <p>Bring a poem, or just your ears. Bengali, English, and the messy space between. We read one poem twice and argue about it once.</p>
+          </div>
+          <div class="club-meta"><span>Long Table</span><span class="just">just turn up</span></div>
+        </article>
+
+        <article class="club-card reveal" data-delay="1">
+          <div class="club-top">
+            <div class="club-day"><b>Wed</b><span>6.30 pm</span></div>
+            <span class="club-num">02 / 05</span>
+          </div>
+          <div>
+            <h3>English Conversation</h3>
+            <p>Slow, friendly, no grammar police. All levels welcome — especially if you have been meaning to come for a year.</p>
+          </div>
+          <div class="club-meta"><span>Quiet Room</span><span class="just">just turn up</span></div>
+        </article>
+
+        <article class="club-card reveal" data-delay="2">
+          <div class="club-top">
+            <div class="club-day"><b>Sat</b><span>11.00 am</span></div>
+            <span class="club-num">03 / 05</span>
+          </div>
+          <div>
+            <h3>Kids’ Story Hour</h3>
+            <p>Ages 4–9. Cushions provided. One story in Bengali, one in English, and a drawing that never looks like the instructions.</p>
+          </div>
+          <div class="club-meta"><span>Kids’ Corner</span><span class="just">just turn up</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Numbers -->
+  <section class="section section--plum" aria-labelledby="numbers-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-index">The room / 03</span>
+        <div>
+          <p class="eyebrow">Measured in people, not clicks</p>
+          <h2 class="section-title" id="numbers-title">A small room, <span class="ital">a long reach</span></h2>
+        </div>
+        <p class="section-lead muted">No algorithm decides what you read next. A neighbour does. These are the numbers behind the notices on our board.</p>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat reveal">
+          <strong class="stat-num"><span data-count="2000">2,000</span></strong>
+          <span class="stat-label">Books on the shelves</span>
+          <span class="stat-note">Donated, repaired, and read hard.</span>
+        </div>
+        <div class="stat reveal" data-delay="1">
+          <strong class="stat-num"><span data-count="620">620</span></strong>
+          <span class="stat-label">Members, all free</span>
+          <span class="stat-note">A formality, not a paywall.</span>
+        </div>
+        <div class="stat reveal" data-delay="2">
+          <strong class="stat-num"><span data-count="5">5</span></strong>
+          <span class="stat-label">Clubs every week</span>
+          <span class="stat-note">Poetry, film, chess, kids, English.</span>
+        </div>
+        <div class="stat reveal" data-delay="3">
+          <strong class="stat-num"><span data-count="40">40</span></strong>
+          <span class="stat-label">Volunteer mentors</span>
+          <span class="stat-note">Retired teachers, students, neighbours.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section class="section section--acid" aria-labelledby="voice-title">
+    <div class="wrap voice">
+      <h2 id="voice-title" class="sr-only">A voice from the room</h2>
+      <div class="voice-grid">
+        <div>
+          <p class="eyebrow" style="color:var(--ink)">A voice from the long table</p>
+          <blockquote class="voice-quote">
+            <span class="mark" aria-hidden="true">“</span>I finished my first English novel here. I was 52. Nobody laughed when I asked what a word meant.
+          </blockquote>
+          <div class="voice-person">
+            <span class="voice-avatar"><img src="assets/portrait-1.jpg" alt="Madhabi, a member since 2019, photographed in the reading room" width="800" height="1199" loading="lazy"></span>
+            <span class="who"><b>Madhabi</b> member since 2019<span>read 34 books last year</span></span>
+          </div>
+        </div>
+        <div class="voice-side" aria-hidden="true">
+          <div class="voice-seal"><span><b>620</b>members<br>one table</span></div>
+          <span class="mono" style="font-size:9px;letter-spacing:.06em">Bhowanipore · 4.40pm</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing -->
+  <section class="section closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <div class="closing-grid">
+        <div>
+          <p class="eyebrow">The last page of this page</p>
+          <h2 class="closing-title" id="closing-title">There’s a chair with <em>your name</em> on it.</h2>
+          <div class="closing-actions">
+            <a class="btn btn--acid" href="visit.html">Plan a visit <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn--ghost" style="color:var(--paper);border-color:rgba(234,227,210,.4)" href="membership.html">Become a member <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="closing-side">
+          <svg class="chair-drawing" viewBox="0 0 220 220" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M42 18v164M42 78h118M42 138h118M160 18v164M42 198h118M74 78v60M118 78v60"/>
+            <path d="M56 138v18h90v-18" stroke-opacity=".7"/>
+            <path d="M86 122h34v10H86z" fill="currentColor" stroke="none" opacity=".85"/>
+            <circle cx="196" cy="30" r="7" stroke-opacity=".6"/>
+          </svg>
+          <p class="small"><b>Open Tue–Sun.</b><br>Closed Mondays — the room rests, the books don’t.<br>14A Atul Krishna Bose Lane, first floor, yellow gate.</p>
+          <a class="link-arrow" href="visit.html" style="color:var(--paper);border-color:rgba(234,227,210,.4)">Find the door <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">KITABGHAR<span class="brand-star" aria-hidden="true">✳</span></span>
+        <span class="brand-bn" lang="bn">কিতাবঘর</span>
+        <p>A community library and learning commons in Bhowanipore, Kolkata. Free to enter, free to read. A room, a shelf, a key to the city.</p>
+      </div>
+      <div class="footer-col">
+        <h3>The room</h3>
+        <ul>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="rooms.html">Reading rooms</a></li>
+          <li><a href="events.html">Events &amp; clubs</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="impact.html">Impact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Come in</h3>
+        <ul>
+          <li><a href="visit.html">Plan a visit</a></li>
+          <li><a href="visit.html#donate">Donate books</a></li>
+          <li><a href="membership.html#faq">FAQ</a></li>
+          <li><a href="mailto:hello@kitabghar.in">Email us</a></li>
+          <li><a href="https://instagram.com">@kitabghar.kolkata</a></li>
+        </ul>
+      </div>
+      <div class="footer-visit">
+        <b>14A Atul Krishna Bose Lane</b>
+        <span>Bhowanipore, Kolkata 700020</span>
+        <div class="hours">
+          <span>Tue–Fri</span><span>10am–8pm</span>
+          <span>Saturday</span><span>9am–9pm</span>
+          <span>Sunday</span><span>10am–6pm</span>
+          <span>Monday</span><span>closed</span>
+        </div>
+        <a href="mailto:hello@kitabghar.in" style="color:var(--acid)">hello@kitabghar.in</a>
+        <span class="bn" lang="bn">পড়তে আসুন। চা আছে।</span>
+      </div>
+    </div>
+    <div class="footer-big" aria-hidden="true">কিতাবঘর · KITABGHAR</div>
+    <div class="footer-base">
+      <span>© <span data-year>2026</span> Kitabghar · Bhowanipore, Kolkata · est. 2018</span>
+      <span>Design demo · a fictional library · forms don’t send · <span class="accent">paper, ink &amp; pixels</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
 </body>
 </html>
