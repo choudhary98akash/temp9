@@ -8,6 +8,7 @@
 
   /* ---------------- Opening hours ---------------- */
   // 0 = Sunday ... 1 = Monday (closed)
+  /* editor:hours:start */
   const HOURS = {
     0: { open: 10, close: 18, label: 'Sunday' },
     1: null,
@@ -17,6 +18,7 @@
     5: { open: 10, close: 20, label: 'Friday' },
     6: { open: 9, close: 21, label: 'Saturday' }
   };
+  /* editor:hours:end */
   const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   const fmtHour = (h) => `${h % 12 === 0 ? 12 : h % 12}${h < 12 ? 'am' : 'pm'}`;
 

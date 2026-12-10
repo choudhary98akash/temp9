@@ -12,7 +12,7 @@
 <meta property="og:image" content="assets/kolkata.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Noto+Serif+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Noto+Serif+Bengali:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
@@ -80,7 +80,7 @@
         <div class="page-meta">
           <div class="row"><span>Open</span><b>Tue–Sun</b></div>
           <div class="row"><span>Closed</span><b>Mondays</b></div>
-          <div class="row"><span>Phone</span><b>+91&nbsp;33&nbsp;4000&nbsp;2018</b></div>
+          <div class="row"><span>Phone</span><b data-fact="phone">+91&nbsp;33&nbsp;4000&nbsp;2018</b></div>
           <div class="row"><span>Reply time</span><b>within a day</b></div>
         </div>
       </div>
@@ -94,8 +94,8 @@
         <div class="address-card reveal">
           <span class="address-stamp" aria-hidden="true"><b>700 020</b>Bhowanipore<br>Kolkata</span>
           <p class="address-label">The address</p>
-          <h2 class="address-big" id="address-title">14A Atul Krishna Bose Lane</h2>
-          <p style="font-size:.95rem;color:var(--muted);max-width:36ch">Bhowanipore, Kolkata 700020. First floor, above the tailor’s, entered from the lane — not the main road.</p>
+          <h2 class="address-big" id="address-title" data-fact="address.line1">14A Atul Krishna Bose Lane</h2>
+          <p style="font-size:.95rem;color:var(--muted);max-width:36ch"><span data-fact="address.line2">Bhowanipore, Kolkata 700020</span>. First floor, above the tailor’s, entered from the lane — not the main road.</p>
           <div class="address-lines">
             <div class="address-line"><span>Landmark</span><b>Opposite the wood-apple tree</b></div>
             <div class="address-line"><span>Gate</span><b>Ochre yellow, buzzer once</b></div>
@@ -114,19 +114,19 @@
           <table class="hours-table">
             <thead><tr><th scope="col">Day</th><th scope="col">Open</th></tr></thead>
             <tbody>
-              <tr data-day="1"><td>Monday</td><td>Closed — rest &amp; restock</td></tr>
-              <tr data-day="2"><td>Tuesday</td><td>10.00 am – 8.00 pm</td></tr>
-              <tr data-day="3"><td>Wednesday</td><td>10.00 am – 8.00 pm</td></tr>
-              <tr data-day="4"><td>Thursday</td><td>10.00 am – 8.00 pm</td></tr>
-              <tr data-day="5"><td>Friday</td><td>10.00 am – 8.00 pm</td></tr>
-              <tr data-day="6"><td>Saturday</td><td>9.00 am – 9.00 pm</td></tr>
-              <tr data-day="0"><td>Sunday</td><td>10.00 am – 6.00 pm</td></tr>
+              <tr data-day="1"><td>Monday</td><td data-fact="hours.monday" data-fact-format="table">Closed — rest &amp; restock</td></tr>
+              <tr data-day="2"><td>Tuesday</td><td data-fact="hours.weekday" data-fact-format="table">10.00 am – 8.00 pm</td></tr>
+              <tr data-day="3"><td>Wednesday</td><td data-fact="hours.weekday" data-fact-format="table">10.00 am – 8.00 pm</td></tr>
+              <tr data-day="4"><td>Thursday</td><td data-fact="hours.weekday" data-fact-format="table">10.00 am – 8.00 pm</td></tr>
+              <tr data-day="5"><td>Friday</td><td data-fact="hours.weekday" data-fact-format="table">10.00 am – 8.00 pm</td></tr>
+              <tr data-day="6"><td>Saturday</td><td data-fact="hours.saturday" data-fact-format="table">9.00 am – 9.00 pm</td></tr>
+              <tr data-day="0"><td>Sunday</td><td data-fact="hours.sunday" data-fact-format="table">10.00 am – 6.00 pm</td></tr>
             </tbody>
           </table>
           <p class="hours-note">Last entry thirty minutes before closing. The gate is locked at closing time, not before. If you are late, call — someone usually is.</p>
           <div class="on-dark" style="margin-top:24px;padding:16px 18px;background:var(--plum);color:var(--paper);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center">
             <span class="mono" style="font-size:9px;line-height:1.6">Today’s door<br><b style="font-size:13px;color:var(--acid)" data-open-line>We are <span class="live">open right now</span></b></span>
-            <a class="link-arrow" href="tel:+913340002018" style="color:var(--paper);border-color:rgba(234,227,210,.4)">Call the desk <span aria-hidden="true">→</span></a>
+            <a class="link-arrow" href="tel:+913340002018" data-fact-href="phone" style="color:var(--paper);border-color:rgba(234,227,210,.4)">Call the desk <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -274,7 +274,7 @@
 
       <div style="display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line-strong);margin-top:32px;padding-top:18px">
         <p style="max-width:54ch;font-size:.9rem;margin:0;color:var(--muted)">Bringing more than twenty books, or a whole shelf? Call ahead and we will send two people with a trolley. We can also collect within Bhowanipore on Sundays.</p>
-        <a class="btn btn--small" href="tel:+913340002018">Call the desk <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--small" href="tel:+913340002018" data-fact-href="phone">Call the desk <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
@@ -294,11 +294,11 @@
       <div class="contact-grid" style="margin-bottom:clamp(34px,5vw,56px)">
         <div class="contact-item">
           <span class="k">Phone · Tue–Sun, 10–8</span>
-          <a href="tel:+913340002018">+91&nbsp;33&nbsp;4000&nbsp;2018</a>
+          <a href="tel:+913340002018" data-fact="phone" data-fact-href="phone">+91&nbsp;33&nbsp;4000&nbsp;2018</a>
         </div>
         <div class="contact-item">
           <span class="k">Email · replies within a day</span>
-          <a href="mailto:hello@kitabghar.in">hello@kitabghar.in</a>
+          <a href="mailto:hello@kitabghar.in" data-fact="email" data-fact-href="email">hello@kitabghar.in</a>
         </div>
         <div class="contact-item">
           <span class="k">Instagram · the noticeboard, online</span>
@@ -369,8 +369,8 @@
         <div class="section-head-side">
           <p style="font-size:.95rem;margin:0">14A Atul Krishna Bose Lane, Bhowanipore, Kolkata 700020. Tuesday to Sunday. Mondays, the room rests.</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap">
-            <a class="btn" href="tel:+913340002018">Call the desk <span class="arrow" aria-hidden="true">→</span></a>
-            <a class="btn btn--ghost" href="mailto:hello@kitabghar.in">Email <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn" href="tel:+913340002018" data-fact-href="phone">Call the desk <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="mailto:hello@kitabghar.in" data-fact-href="email">Email <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
@@ -403,20 +403,20 @@
           <li><a href="visit.html">Plan a visit</a></li>
           <li><a href="visit.html#donate">Donate books</a></li>
           <li><a href="membership.html#faq">FAQ</a></li>
-          <li><a href="mailto:hello@kitabghar.in">Email us</a></li>
+          <li><a href="mailto:hello@kitabghar.in" data-fact-href="email">Email us</a></li>
           <li><a href="https://instagram.com">@kitabghar.kolkata</a></li>
         </ul>
       </div>
       <div class="footer-visit">
-        <b>14A Atul Krishna Bose Lane</b>
-        <span>Bhowanipore, Kolkata 700020</span>
+        <b data-fact="address.line1">14A Atul Krishna Bose Lane</b>
+        <span data-fact="address.line2">Bhowanipore, Kolkata 700020</span>
         <div class="hours">
-          <span>Tue–Fri</span><span>10am–8pm</span>
-          <span>Saturday</span><span>9am–9pm</span>
-          <span>Sunday</span><span>10am–6pm</span>
-          <span>Monday</span><span>closed</span>
+          <span>Tue–Fri</span><span data-fact="hours.weekday">10am–8pm</span>
+          <span>Saturday</span><span data-fact="hours.saturday">9am–9pm</span>
+          <span>Sunday</span><span data-fact="hours.sunday">10am–6pm</span>
+          <span>Monday</span><span data-fact="hours.monday">closed</span>
         </div>
-        <a href="mailto:hello@kitabghar.in" style="color:var(--acid)">hello@kitabghar.in</a>
+        <a href="mailto:hello@kitabghar.in" data-fact="email" data-fact-href="email" style="color:var(--acid)">hello@kitabghar.in</a>
         <span class="bn" lang="bn">পড়তে আসুন। চা আছে।</span>
       </div>
     </div>
