@@ -94,7 +94,13 @@
             <a class="btn" href="visit.html">Plan a visit <span class="arrow" aria-hidden="true">↗</span></a>
             <a class="btn btn--ghost" href="collection.html">Browse the shelves <span class="arrow" aria-hidden="true">→</span></a>
           </div>
-          <p class="hero-footnote">No membership needed to sit · বাংলা ও English</p>
+          <div class="hero-quick" aria-label="Quick facts">
+            <span><b>2,000</b> books</span>
+            <span><b>3</b> reading rooms</span>
+            <span><b>5</b> weekly clubs</span>
+            <span><b>₹0</b> to enter</span>
+          </div>
+          <p class="hero-footnote">No membership needed to sit · বাংলা ও English · first floor, yellow gate</p>
         </div>
 
         <div class="hero-media">
@@ -111,6 +117,10 @@
           <div class="hero-sticker" aria-hidden="true">
             <span><strong>2018</strong><em>est.</em><br>a chair<br>for you</span>
           </div>
+          <div class="hero-note-card">
+            <span class="hero-note-k">Today at the room</span>
+            <p><strong>Quiet reading</strong> all day. <strong>Poetry Circle</strong> Tue 7pm. Borrow 2 books for 3 weeks — no fines, ever.</p>
+          </div>
         </div>
       </div>
 
@@ -125,6 +135,12 @@
   <!-- Ticker -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
+      <span class="marquee-item"><b>Read</b> <span class="sep">✳</span> বই</span>
+      <span class="marquee-item"><b>Sit</b> <span class="sep">✳</span> quiet room</span>
+      <span class="marquee-item"><b>Meet</b> <span class="sep">✳</span> five clubs</span>
+      <span class="marquee-item"><b>Belong</b> <span class="sep">✳</span> চা আছে</span>
+      <span class="marquee-item"><b><span data-fact="books">2,000</span> books</b> <span class="sep">✳</span> <span data-fact="members">620</span> members</span>
+      <span class="marquee-item"><b>Free</b> <span class="sep">✳</span> to enter, to read</span>
       <span class="marquee-item"><b>Read</b> <span class="sep">✳</span> বই</span>
       <span class="marquee-item"><b>Sit</b> <span class="sep">✳</span> quiet room</span>
       <span class="marquee-item"><b>Meet</b> <span class="sep">✳</span> five clubs</span>
@@ -217,7 +233,7 @@
       </div>
 
       <div class="shelf-note">
-        <span>Five of 2,000. The rest are on shelves, not algorithms.</span>
+        <span>Five of <span data-fact="books">2,000</span>. The rest are on shelves, not algorithms.</span>
         <a class="link-arrow" href="collection.html">Browse the full collection <span aria-hidden="true">→</span></a>
       </div>
     </div>
@@ -289,12 +305,12 @@
 
       <div class="stat-grid">
         <div class="stat reveal">
-          <strong class="stat-num"><span data-count="2000">2,000</span></strong>
+          <strong class="stat-num"><span data-count="2000" data-fact="books">2,000</span></strong>
           <span class="stat-label">Books on the shelves</span>
           <span class="stat-note">Donated, repaired, and read hard.</span>
         </div>
         <div class="stat reveal" data-delay="1">
-          <strong class="stat-num"><span data-count="620">620</span></strong>
+          <strong class="stat-num"><span data-count="620" data-fact="members">620</span></strong>
           <span class="stat-label">Members, all free</span>
           <span class="stat-note">A formality, not a paywall.</span>
         </div>
@@ -328,7 +344,7 @@
           </div>
         </div>
         <div class="voice-side" aria-hidden="true">
-          <div class="voice-seal"><span><b>620</b>members<br>one table</span></div>
+          <div class="voice-seal"><span><b data-fact="members">620</b>members<br>one table</span></div>
           <span class="mono" style="font-size:9px;letter-spacing:.06em">Bhowanipore · 4.40pm</span>
         </div>
       </div>
@@ -387,20 +403,20 @@
           <li><a href="visit.html">Plan a visit</a></li>
           <li><a href="visit.html#donate">Donate books</a></li>
           <li><a href="membership.html#faq">FAQ</a></li>
-          <li><a href="mailto:hello@kitabghar.in">Email us</a></li>
+          <li><a href="mailto:hello@kitabghar.in" data-fact-href="email">Email us</a></li>
           <li><a href="https://instagram.com">@kitabghar.kolkata</a></li>
         </ul>
       </div>
       <div class="footer-visit">
-        <b>14A Atul Krishna Bose Lane</b>
-        <span>Bhowanipore, Kolkata 700020</span>
+        <b data-fact="address.line1">14A Atul Krishna Bose Lane</b>
+        <span data-fact="address.line2">Bhowanipore, Kolkata 700020</span>
         <div class="hours">
-          <span>Tue–Fri</span><span>10am–8pm</span>
-          <span>Saturday</span><span>9am–9pm</span>
-          <span>Sunday</span><span>10am–6pm</span>
-          <span>Monday</span><span>closed</span>
+          <span>Tue–Fri</span><span data-fact="hours.weekday">10am–8pm</span>
+          <span>Saturday</span><span data-fact="hours.saturday">9am–9pm</span>
+          <span>Sunday</span><span data-fact="hours.sunday">10am–6pm</span>
+          <span>Monday</span><span data-fact="hours.monday">closed</span>
         </div>
-        <a href="mailto:hello@kitabghar.in" style="color:var(--acid)">hello@kitabghar.in</a>
+        <a href="mailto:hello@kitabghar.in" data-fact="email" data-fact-href="email" style="color:var(--acid)">hello@kitabghar.in</a>
         <span class="bn" lang="bn">পড়তে আসুন। চা আছে।</span>
       </div>
     </div>
